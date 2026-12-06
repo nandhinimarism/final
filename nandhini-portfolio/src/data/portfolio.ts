@@ -21,7 +21,7 @@ export const profile = {
   years: '2023–2027',
   cgpa: '8.74/10',
   /** Put a portrait at public/images/profile.jpg, then set this to '/images/profile.jpg' */
-  photo: 'nandhini-portfolio/public/images/Photograph.jpeg',
+  photo: '/images/profile.jpg',
   /** Put a PDF at public/resume.pdf, then set this to '/resume.pdf' (button hides while empty) */
   resume: 'https://drive.google.com/file/d/1OssoPcVLbIzxJQDOeojPl-hxa2rNADS7/view?usp=sharing',
 };
